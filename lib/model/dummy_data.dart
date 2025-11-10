@@ -1,0 +1,58 @@
+import 'package:e_commerce/model/product_model.dart';
+
+List<Product> products = [
+  Product(
+    id: '1',
+    name: 'Wireless Headphone',
+    description: 'High-quality wireless headphones with noise cancellation and premium sound quality.',
+    price: 99.99,
+    image: 'assets/images/headphone.jpg', 
+    rating: 5,
+    reviews: 23,
+  ),
+  Product(
+    id: '2',
+    name: 'Smart Watch',
+    description: 'Feature-rich smartwatch with health monitoring, GPS, and smartphone connectivity.',
+    price: 199.99,
+    image: 'assets/images/smartwatch.jpg',
+    rating: 5,
+    reviews: 15,
+  ),
+  Product(
+    id: '3',
+    name: 'Laptop Backpack',
+    description: 'Durable and stylish backpack perfect for professionals and students.',
+    price: 49.99,
+    image: 'assets/images/backpack.jpg',
+    rating: 5,
+    reviews: 89,
+  ),
+  Product(
+    id: '4',
+    name: 'Smartphone',
+    description: 'Latest smartphone with advanced camera system, powerful processor.',
+    price: 699.99,
+    image: 'assets/images/smartphone.jpg',
+    rating: 5,
+    reviews: 42,
+  ),
+  Product(
+    id: '5',
+    name: 'Running Shoes',
+    description: 'Comfortable running shoes with excellent cushioning and support.',
+    price: 79.99,
+    image: 'assets/images/shoes.jpg',
+    rating: 5,
+    reviews: 80,
+  ),
+  Product(
+    id: '6',
+    name: 'Coffee Maker',
+    description: 'Automatic coffee maker for the perfect brew every morning.',
+    price: 129.99,
+    image: 'assets/images/coffee_maker.jpg',
+    rating: 5,
+    reviews: 5,
+  ),
+];
